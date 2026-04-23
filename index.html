@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Planets of the Solar System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Planets of the Solar System</h1>
+  <p id="intro">Click a planet to learn about it. Try the quiz or discover a random fact!</p>
+
+  <div id="planet-buttons">
+    <button class="btn" onclick="showPlanet(0)">Mercury</button>
+    <button class="btn" onclick="showPlanet(1)">Venus</button>
+    <button class="btn" onclick="showPlanet(2)">Earth</button>
+    <button class="btn" onclick="showPlanet(3)">Mars</button>
+    <button class="btn" onclick="showPlanet(4)">Jupiter</button>
+    <button class="btn" onclick="showPlanet(5)">Saturn</button>
+    <button class="btn" onclick="showPlanet(6)">Uranus</button>
+    <button class="btn" onclick="showPlanet(7)">Neptune</button>
+  </div>
+
+  <div id="planet-info">
+    <div id="planet-symbol">☀️</div>
+    <h2 id="planet-name" style="text-align:center;">Select a Planet</h2>
+    <p id="planet-description" style="text-align:center;">Choose a planet above to see its details.</p>
+    <div id="planet-table"></div>
+  </div>
+
+  <div id="fact-box">
+    <h2>Random Space Fact</h2>
+    <p id="fact-text">Press the button to get a random fact about our solar system.</p>
+    <button class="btn" onclick="showFact()">Get a Random Fact</button>
+  </div>
+
+  <div id="quiz-section">
+    <h2>Planet Quiz</h2>
+    <p id="quiz-question">Press "Start Quiz" to begin!</p>
+    <div id="quiz-options"></div>
+    <p id="quiz-result"></p>
+    <p id="quiz-score">Score: 0 / 0</p>
+    <button class="btn" onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <footer>
+    <p>Web Programming Project &mdash; Planets of the Solar System</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
